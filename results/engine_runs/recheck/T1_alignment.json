@@ -1,0 +1,7 @@
+{
+  "tile0_equals_macenko_reference": true,
+  "trc_token_agreement": 1.0,
+  "median_tissue_fraction_abs_diff": 0.0,
+  "old_tau_target_agreement": 1.0,
+  "passed": true
+}

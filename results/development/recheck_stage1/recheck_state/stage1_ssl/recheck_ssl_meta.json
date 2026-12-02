@@ -1,0 +1,13 @@
+{
+  "tau": 1.2,
+  "occ": 0.1,
+  "target_pos": 0.25,
+  "pos_rate_at_tau": 0.25275611194861375,
+  "pos_rate_at_0.10": 0.9990692796749033,
+  "ssl_epochs": 30,
+  "ssl_batch": 32,
+  "done": true,
+  "sig": "6b884a98",
+  "n_adapter_tensors": 288,
+  "sha1": "54dbf9bfc998"
+}

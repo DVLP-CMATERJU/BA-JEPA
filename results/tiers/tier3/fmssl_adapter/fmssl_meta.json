@@ -1,0 +1,12 @@
+{
+ "tau": 1.2,
+ "occ": 0.1,
+ "epochs": 30,
+ "batch": 32,
+ "context_mode": "drop",
+ "mu": 0.3,
+ "done": true,
+ "sig": "6b884a98",
+ "n_adapter_tensors": 288,
+ "sha1": "9ac70b805da6"
+}

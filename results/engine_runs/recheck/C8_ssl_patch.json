@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "reproduces_cache_at_old_tau": true,
+  "new_tau_matches_h_edge_target": true,
+  "calib_helper_matches": true
+}

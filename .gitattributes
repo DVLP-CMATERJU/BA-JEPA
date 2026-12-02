@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.npz binary
+*.parquet binary
+*.db binary
+*.pkl binary
+*.pt binary

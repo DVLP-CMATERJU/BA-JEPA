@@ -1,0 +1,7 @@
+{
+  "d4_max_err": 0.0,
+  "e2e_max_err": 0.0,
+  "passed": true,
+  "percrop_src": "CoNSeP train[0]",
+  "percrop_fg_pixels_off_by_gt_0.05": 0.14018516504103365
+}

@@ -1,0 +1,8 @@
+{
+  "old_dxmap_mean_abs": 9.072633844198208e-08,
+  "old_dymap_mean_abs": 1.4435499906539917e-08,
+  "fixed_dxmap_mean": 0.1875,
+  "fixed_dymap_mean": 0.18749995529651642,
+  "cv2_sobel_dx_sign": 1.0,
+  "passed": 1.0
+}

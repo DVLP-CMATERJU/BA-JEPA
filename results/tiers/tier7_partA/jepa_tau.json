@@ -1,0 +1,8 @@
+{
+ "glas_f0": 1.35,
+ "consep_f0": 1.275,
+ "glas_f0_o2_rp0.1": 1.6,
+ "glas_f0_o2_rp0.4": 1.175,
+ "glas_f0_o2_occ0.05": 1.6,
+ "glas_f0_o2_occ0.2": 1.05
+}

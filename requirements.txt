@@ -1,0 +1,23 @@
+# Python 3.10+.  Install PyTorch for your platform first (https://pytorch.org), then:
+#   pip install -r requirements.txt
+torch>=2.0
+torchvision
+# Pinned: the DoRA layer matcher and the stored checkpoints use the Dinov2 module
+# names of this release (the tier runners check this before training).
+transformers==4.57.3
+timm>=0.9.12
+huggingface_hub
+datasets>=2.18
+numpy>=1.24
+scipy>=1.10
+scikit-image>=0.21
+opencv-python-headless
+pandas
+pyarrow
+torchstain>=1.3.0
+monai>=1.3
+einops
+tqdm
+matplotlib
+grad-cam>=1.5
+optuna>=3.6

@@ -1,0 +1,8 @@
+dataset,K_claimed,n_train_labelled,n_val_labelled,total_labelled,claimed_frac,true_frac
+glas,8,8,17,25,0.094,0.294
+glas,16,16,17,33,0.188,0.388
+glas,all,68,17,85,0.8,1.0
+consep,4,4,5,9,0.148,0.333
+consep,8,8,5,13,0.296,0.481
+consep,16,16,5,21,0.593,0.778
+consep,all,22,5,27,0.815,1.0

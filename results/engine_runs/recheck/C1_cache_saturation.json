@@ -1,0 +1,9 @@
+{
+  "n_tiles": 25000,
+  "pos_all_tokens": 0.9958383673469388,
+  "pos_tissue_tokens": 0.9985902264511699,
+  "tissue_token_frac": 0.972800612244898,
+  "all_ones_tiles": 0.90948,
+  "tau_e": 0.1,
+  "occupancy": 0.1
+}

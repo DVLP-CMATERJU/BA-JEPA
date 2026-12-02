@@ -1,0 +1,17 @@
+{
+ "n_complete": 24,
+ "best_value_val_aji": 0.6751374782583075,
+ "best_params": {
+  "rank": 16,
+  "ft_base_lr": 0.00011563872963871341,
+  "ft_dec_lr": 0.00020626437326943273,
+  "boundary_dou_weight": 0.33279364180876736,
+  "cldice_weight": 0.055783469152327056,
+  "tversky_alpha_nuclei": 0.49395699902282586
+ },
+ "proxy": {
+  "train_tiles": 600,
+  "val_images": 64,
+  "epochs": 5
+ }
+}

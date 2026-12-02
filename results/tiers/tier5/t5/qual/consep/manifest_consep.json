@@ -1,0 +1,54 @@
+{
+ "dataset": "consep",
+ "test_index": 4,
+ "n_gt": 1359,
+ "tags": {
+  "A": "A_consep_s0_j1",
+  "B": "T3_consep_b_fixed_s0_r1",
+  "C": "FM_consep_s0_j1",
+  "D": "FMSSL_consep_s0_j1",
+  "E": "T7_consep_dsemi_K16_s0_r1",
+  "F": "FMMIX_consep_K16_s0_j1",
+  "B16": "T5_consep_bmatched_K16_s0_r1"
+ },
+ "aji": {
+  "A": 0.0019942966035116643,
+  "B": 0.5762559146393532,
+  "C": 0.5751574950803993,
+  "D": 0.5803475408987749,
+  "E": 0.5749755889577518,
+  "F": 0.5729983594072324,
+  "B16": 0.5716723989445429
+ },
+ "cam_method": {
+  "A": "gradcam:Conv2d",
+  "B": "fullgrad(-4 off-path bias layers)",
+  "C": "fullgrad(-4 off-path bias layers)",
+  "D": "fullgrad(-4 off-path bias layers)",
+  "E": "fullgrad(-4 off-path bias layers)",
+  "F": "fullgrad(-4 off-path bias layers)",
+  "B16": "fullgrad(-4 off-path bias layers)"
+ },
+ "views": {
+  "top": [
+   0,
+   0,
+   1000
+  ],
+  "zoom": [
+   529,
+   543,
+   256
+  ]
+ },
+ "cam_tile": [
+  562,
+  507,
+  224
+ ],
+ "cell_px": 768,
+ "gap_px": 16,
+ "missing": [],
+ "complete": true,
+ "note": "A-D full labels (seed 0 / fold 0); E, F and B16 at K=16 (seed 0)"
+}

@@ -1,0 +1,20 @@
+{
+ "FMK_glas_K16_s0_j1": "FMK_glas_K16_s0_j1.slim.pt",
+ "FMK_glas_K16_s1_j1": "FMK_glas_K16_s1_j1.slim.pt",
+ "FMK_glas_K16_s2_j1": "FMK_glas_K16_s2_j1.slim.pt",
+ "FMSSLK_glas_K16_s0_j1": "FMSSLK_glas_K16_s0_j1.slim.pt",
+ "FMSSLK_glas_K16_s1_j1": "FMSSLK_glas_K16_s1_j1.slim.pt",
+ "FMSSLK_glas_K16_s2_j1": "FMSSLK_glas_K16_s2_j1.slim.pt",
+ "FMSSLK_consep_K16_s0_j1": "FMSSLK_consep_K16_s0_j1.slim.pt",
+ "FMSSLK_consep_K16_s1_j1": "FMSSLK_consep_K16_s1_j1.slim.pt",
+ "FMSSLK_consep_K16_s2_j1": "FMSSLK_consep_K16_s2_j1.slim.pt",
+ "PNK_pannuke_K16_s0_j1": "PNK_pannuke_K16_s0_j1.slim.pt",
+ "PNK_pannuke_K16_s1_j1": "PNK_pannuke_K16_s1_j1.slim.pt",
+ "PNK_pannuke_K16_s2_j1": "PNK_pannuke_K16_s2_j1.slim.pt",
+ "PNSSL_pannuke_K16_s0_j1": "PNSSL_pannuke_K16_s0_j1.slim.pt",
+ "PNSSL_pannuke_K16_s1_j1": "PNSSL_pannuke_K16_s1_j1.slim.pt",
+ "PNSSL_pannuke_K16_s2_j1": "PNSSL_pannuke_K16_s2_j1.slim.pt",
+ "FMK_consep_K16_s0_j1": "FMK_consep_K16_s0_j1.slim.pt",
+ "FMK_consep_K16_s1_j1": "FMK_consep_K16_s1_j1.slim.pt",
+ "FMK_consep_K16_s2_j1": "FMK_consep_K16_s2_j1.slim.pt"
+}

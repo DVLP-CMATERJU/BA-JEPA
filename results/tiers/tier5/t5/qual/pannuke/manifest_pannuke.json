@@ -1,0 +1,54 @@
+{
+ "dataset": "pannuke",
+ "test_index": 120,
+ "n_gt": 99,
+ "tags": {
+  "A": "A_pannuke_f0_j1",
+  "B": "T4_pannuke_b_fixed_f0_r1",
+  "C": "FM_pannuke_f0_j1",
+  "D": "FMSSL_pannuke_f0_j1",
+  "E": "PNMIX0_pannuke_K16_s0_j1",
+  "F": "PNMIX_pannuke_K16_s0_j1",
+  "B16": "PNSUP_pannuke_K16_s0_j1"
+ },
+ "aji": {
+  "A": 0.02773117155565942,
+  "B": 0.7974383147232718,
+  "C": 0.7960974972820799,
+  "D": 0.815882531208841,
+  "E": 0.5676710929374956,
+  "F": 0.501264206346539,
+  "B16": 0.5902578796418275
+ },
+ "cam_method": {
+  "A": "gradcam:Conv2d",
+  "B": "fullgrad(-4 off-path bias layers)",
+  "C": "fullgrad(-4 off-path bias layers)",
+  "D": "fullgrad(-4 off-path bias layers)",
+  "E": "fullgrad(-4 off-path bias layers)",
+  "F": "fullgrad(-4 off-path bias layers)",
+  "B16": "fullgrad(-4 off-path bias layers)"
+ },
+ "views": {
+  "top": [
+   0,
+   0,
+   256
+  ],
+  "zoom": [
+   73,
+   23,
+   128
+  ]
+ },
+ "cam_tile": [
+  10,
+  32,
+  224
+ ],
+ "cell_px": 768,
+ "gap_px": 16,
+ "missing": [],
+ "complete": true,
+ "note": "A-D full labels (seed 0 / fold 0); E, F and B16 at K=16 (seed 0)"
+}

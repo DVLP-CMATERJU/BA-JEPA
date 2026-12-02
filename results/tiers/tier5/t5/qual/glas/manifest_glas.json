@@ -1,0 +1,54 @@
+{
+ "dataset": "glas",
+ "test_index": 10,
+ "n_gt": 32,
+ "tags": {
+  "A": "A_glas_s0_j1",
+  "B": "FM0_glas_s0_j1",
+  "C": "FM_glas_s0_j1",
+  "D": "FMSSL_glas_s0_j1",
+  "E": "T5_glas_dsemi_K16_s0_r1",
+  "F": "FMMIX_glas_K16_s0_j1",
+  "B16": "T5_glas_bmatched_K16_s0_r1"
+ },
+ "aji": {
+  "A": 0.3888636118258308,
+  "B": 0.8694262207463642,
+  "C": 0.7050948602942217,
+  "D": 0.7253719153300209,
+  "E": 0.6996247250724615,
+  "F": 0.6387998998853748,
+  "B16": 0.7389430635080274
+ },
+ "cam_method": {
+  "A": "gradcam:Conv2d",
+  "B": "fullgrad(-2 off-path bias layers)",
+  "C": "fullgrad(-2 off-path bias layers)",
+  "D": "fullgrad(-2 off-path bias layers)",
+  "E": "fullgrad(-2 off-path bias layers)",
+  "F": "fullgrad(-2 off-path bias layers)",
+  "B16": "fullgrad(-2 off-path bias layers)"
+ },
+ "views": {
+  "top": [
+   0,
+   253,
+   522
+  ],
+  "zoom": [
+   158,
+   519,
+   256
+  ]
+ },
+ "cam_tile": [
+  157,
+  551,
+  224
+ ],
+ "cell_px": 768,
+ "gap_px": 16,
+ "missing": [],
+ "complete": true,
+ "note": "A-D full labels (seed 0 / fold 0); E, F and B16 at K=16 (seed 0)"
+}

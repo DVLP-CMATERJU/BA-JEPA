@@ -1,0 +1,27 @@
+{
+ "T7ABL_glas_base_o2_s0": {
+  "adapter_rank": null,
+  "stain_aug": "randstainna",
+  "enhanced_loss": true
+ },
+ "T7ABL_glas_r4_o2_s0": {
+  "adapter_rank": null,
+  "stain_aug": "randstainna",
+  "enhanced_loss": true
+ },
+ "T7ABL_glas_r16_o2_s0": {
+  "adapter_rank": null,
+  "stain_aug": "randstainna",
+  "enhanced_loss": true
+ },
+ "T7ABL_glas_nostain_o2_s0": {
+  "adapter_rank": null,
+  "stain_aug": "none",
+  "enhanced_loss": true
+ },
+ "T7ABL_glas_enhoff_o2_s0": {
+  "adapter_rank": null,
+  "stain_aug": "randstainna",
+  "enhanced_loss": false
+ }
+}

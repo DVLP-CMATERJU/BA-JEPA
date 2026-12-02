@@ -1,0 +1,11 @@
+{
+ "dataset": "glas",
+ "context_vs_full_maxrel": 0.0,
+ "leak_maxabs": 0.0,
+ "peak_gb_warm": 6.32018518447876,
+ "peak_gb_plain": 3.772982597351074,
+ "peak_gb_jepa": 3.913893699645996,
+ "sec_plain": 5.861831426620483,
+ "sec_jepa": 8.999428272247314,
+ "cost_ratio": 1.5352587983642763
+}

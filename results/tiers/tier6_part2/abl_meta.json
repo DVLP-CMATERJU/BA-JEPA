@@ -1,0 +1,42 @@
+{
+ "ABL_consep_r4_s0": {
+  "adapter_rank": null,
+  "stain_aug": "randstainna",
+  "enhanced_loss": true
+ },
+ "ABL_consep_r16_s0": {
+  "adapter_rank": null,
+  "stain_aug": "randstainna",
+  "enhanced_loss": true
+ },
+ "ABL_consep_nostain_s0": {
+  "adapter_rank": null,
+  "stain_aug": "none",
+  "enhanced_loss": true
+ },
+ "ABL_consep_enhoff_s0": {
+  "adapter_rank": null,
+  "stain_aug": "randstainna",
+  "enhanced_loss": false
+ },
+ "ABL_pannuke_r4_f0": {
+  "adapter_rank": null,
+  "stain_aug": "randstainna",
+  "enhanced_loss": true
+ },
+ "ABL_pannuke_r16_f0": {
+  "adapter_rank": null,
+  "stain_aug": "randstainna",
+  "enhanced_loss": true
+ },
+ "ABL_pannuke_nostain_f0": {
+  "adapter_rank": null,
+  "stain_aug": "none",
+  "enhanced_loss": true
+ },
+ "ABL_pannuke_enhoff_f0": {
+  "adapter_rank": null,
+  "stain_aug": "randstainna",
+  "enhanced_loss": false
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "B (DoRA)": {
+  "regime": "dora",
+  "sec_one_epoch_3imgs": 5.909806251525879,
+  "train_batch": 8,
+  "peak_gb_training_bs8": 4.931580066680908,
+  "total_params_M": 310.726594,
+  "trainable_M": 7.374786,
+  "peak_gb_inference_bs1": 2.7202343940734863
+ },
+ "Full fine-tuning": {
+  "regime": "full",
+  "sec_one_epoch_3imgs": 6.478074312210083,
+  "train_batch": 8,
+  "peak_gb_training_bs8": 7.580270290374756,
+  "total_params_M": 309.055426,
+  "trainable_M": 309.055426,
+  "peak_gb_inference_bs1": 3.1985483169555664
+ }
+}

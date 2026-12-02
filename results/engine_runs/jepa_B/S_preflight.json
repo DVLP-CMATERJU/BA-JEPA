@@ -1,0 +1,12 @@
+{
+ "dataset": "consep",
+ "context_vs_full_maxrel": 0.0,
+ "leak_maxabs": 0.0,
+ "peak_gb_warm": 6.321224689483643,
+ "peak_gb_plain": 3.9789304733276367,
+ "peak_gb_jepa": 4.125157833099365,
+ "sec_plain": 12.476683378219604,
+ "sec_jepa": 18.014654636383057,
+ "cost_ratio": 1.443865656463722,
+ "peak_gb_mix": 13.942538261413574
+}

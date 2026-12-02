@@ -1,0 +1,26 @@
+# B-JEPA-SALT-TRC-Optuna v3.1 — Python dependencies
+# Kaggle base images already ship torch/torchvision/numpy/pandas/scikit-image/scipy/opencv.
+# Install the rest with:  pip install -r requirements.txt
+#
+# NOTE: torch_xla is provided by the Kaggle TPU VM image — do NOT pip install it.
+
+torch>=2.0
+torchvision
+timm>=0.9.12
+transformers>=4.38
+datasets>=2.18
+torchstain>=1.3.0
+opencv-python-headless
+scikit-image>=0.21
+scipy>=1.10
+monai>=1.3
+optuna>=3.6
+numpy
+pandas
+pyarrow
+einops
+tqdm
+# optional (FLOPs counting in Stage 2 — falls back gracefully if missing)
+fvcore
+# optional (pen-mark / artifact filtering in TRC — falls back gracefully if missing)
+wsi-tile-cleanup
